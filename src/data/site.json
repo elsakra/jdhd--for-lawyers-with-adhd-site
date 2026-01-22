@@ -1,0 +1,94 @@
+{
+  "company": {
+    "name": "JDHD",
+    "tagline": "For Lawyers with ADHD",
+    "description": "JDHD is an ecosystem that helps release the near-limitless untapped potential in lawyers with ADHD (whether they know they have it or not.) With its array of professional consulting services—including 1:1 executive consulting, group coaching, intimate mastermind groups, a private Discord community, a podcast, CLE credit, and a novel approach to implementing '7 ADHD Fundamentals'—JDHD helps lawyers with ADHD find the right tools in the right place at the right time.",
+    "phone": null,
+    "email": "Marshall@TheJDHD.com",
+    "address": null,
+    "hours": null
+  },
+  "branding": {
+    "logo": "https://res.cloudinary.com/dil14r8je/image/upload/v1769108051/auto-site-builder/JDHD%20%7C%20For%20Lawyers%20with%20ADHD/image_0.png",
+    "primaryColor": "#1e3a5f",
+    "secondaryColor": null
+  },
+  "hero": {
+    "headline": "FOR LAWYERS WITH ADHD",
+    "subheadline": "JDHD is an ecosystem that helps release the near-limitless untapped potential in lawyers with ADHD (whether they know they have it or not.)",
+    "cta": {
+      "label": "LEARN ABOUT",
+      "href": "/about"
+    },
+    "secondaryCta": {
+      "label": "CONTACT US",
+      "href": "https://www.taftlaw.com/"
+    },
+    "backgroundImage": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1920&h=1080&fit=crop&q=80",
+    "imageOpacity": 35
+  },
+  "sections": {
+    "about": {
+      "headline": "About JDHD",
+      "content": "JDHD is a place for ADHD lawyers, whether they know they have it or not. JDHD helps lawyers learn about ADHD and how it shows up in their lives and their law practices. Practicing law is hard enough - there's a lot to get right. We must help our clients in the best way possible while managing unrelenting pressure to bill time and generate revenue. For some lawyers, law is even harder than that. JDHD helps high achievers in and around the legal profession get diagnosed, get treated, and get to work in new and powerful ways.",
+      "image": "https://plus.unsplash.com/premium_photo-1661328082931-6ff99534f69f?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8bGF3JTIwb2ZmaWNlJTIwaW50ZXJpb3IlMjBwcm9mZXNzaW9uYWx8ZW58MHwwfHx8MTc2OTEwNzkzN3ww&ixlib=rb-4.1.0&q=85",
+      "values": [
+        {
+          "title": "Strengths-Based",
+          "description": "Focus on leveraging your natural ADHD strengths"
+        },
+        {
+          "title": "Practical Tools",
+          "description": "Real-world solutions for lawyers with ADHD"
+        },
+        {
+          "title": "Individualized Attention",
+          "description": "Personalized coaching and consulting services"
+        },
+        {
+          "title": "Untapped Potential",
+          "description": "Release the near-limitless potential in ADHD lawyers"
+        }
+      ]
+    },
+    "services": {
+      "headline": "What We Do"
+    },
+    "team": {
+      "headline": "Our Team"
+    },
+    "testimonials": {
+      "headline": "What Our Clients Say"
+    },
+    "contact": {
+      "headline": "Contact Us"
+    }
+  },
+  "navigation": {
+    "items": [
+      {
+        "label": "Home",
+        "href": "/contact"
+      }
+    ],
+    "ctaButton": {
+      "label": "GET IN TOUCH",
+      "href": "/contact"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 JDHD. All rights reserved.",
+    "socialLinks": {
+      "facebook": null,
+      "twitter": null,
+      "instagram": null,
+      "linkedin": null
+    }
+  },
+  "seo": {
+    "title": "Home | JDHD | For Lawyers with ADHD",
+    "description": "JDHD is an ecosystem that helps release the near-limitless untapped potential in lawyers with ADHD (whether they know they have it or not.)"
+  },
+  "theme": "light",
+  "vibe": "community"
+}
